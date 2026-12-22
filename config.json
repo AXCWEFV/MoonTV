@@ -1,11 +1,23 @@
 {
-  "cache_time": 7200,
-  "image_proxy": "https://wsrv.nl/?w=300&output=webp&q=80&url=",
+  "cache_time": 14400,
+  "image_proxy": "/api/image-proxy?url=",
   "parse_site": {},
   "api_site": {
     "hnzy": {
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "name": "🐂 红牛资源"
+    },
+    "ikun": {
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "name": "🏀 iKun资源"
+    },
+    "ruyizy": {
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "name": "🧧 如意资源"
+    },
+    "dyttzy": {
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "name": "🎬 电影天堂"
     },
     "lzzy": {
       "api": "https://cj.lziapi.com/api.php/provide/vod",
@@ -15,17 +27,9 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "name": "🚀 非凡资源"
     },
-    "ruyizy": {
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
-      "name": "🧧 如意资源"
-    },
     "jszy": {
       "api": "https://jszyapi.com/api.php/provide/vod",
       "name": "🚄 极速资源"
-    },
-    "ikun": {
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "name": "🏀 iKun资源"
     },
     "yhzy": {
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
