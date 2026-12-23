@@ -24,21 +24,9 @@
       "name": "🎬 电影天堂",
       "detail": "http://caiji.dyttzyapi.com"
     },
-    "lzzy": {
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "name": "⚡ 量子资源"
-    },
     "ffzy": {
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "name": "🚀 非凡资源"
-    },
-    "jszy": {
-      "api": "https://jszyapi.com/api.php/provide/vod",
-      "name": "🚄 极速资源"
-    },
-    "yhzy": {
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "name": "🌸 樱花动漫"
     }
   },
   "lives": [],
