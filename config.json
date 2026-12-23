@@ -17,7 +17,8 @@
     },
     "dyttzy": {
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-      "name": "🎬 电影天堂"
+      "name": "🎬 电影天堂",
+      "detail": "http://caiji.dyttzyapi.com"
     },
     "lzzy": {
       "api": "https://cj.lziapi.com/api.php/provide/vod",
@@ -36,6 +37,58 @@
       "name": "🌸 樱花动漫"
     }
   },
+  "custom_category": [
+    {
+      "name": "豆瓣高分",
+      "type": "movie",
+      "query": "豆瓣高分"
+    },
+    {
+      "name": "冷门佳片",
+      "type": "movie",
+      "query": "冷门佳片"
+    },
+    {
+      "name": "华语",
+      "type": "movie",
+      "query": "华语"
+    },
+    {
+      "name": "欧美",
+      "type": "movie",
+      "query": "欧美"
+    },
+    {
+      "name": "韩国",
+      "type": "movie",
+      "query": "韩国"
+    },
+    {
+      "name": "日本",
+      "type": "movie",
+      "query": "日本"
+    },
+    {
+      "name": "国产剧",
+      "type": "tv",
+      "query": "国产剧"
+    },
+    {
+      "name": "美剧",
+      "type": "tv",
+      "query": "美剧"
+    },
+    {
+      "name": "纪录片",
+      "type": "tv",
+      "query": "纪录片"
+    },
+    {
+      "name": "短剧",
+      "type": "tv",
+      "query": "短剧"
+    }
+  ],
   "lives": [],
   "flags": [
     "youku",
